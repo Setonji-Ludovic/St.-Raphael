@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --bg: #F4F6F9;
+  --card-bg: #FFFFFF;
+  --ink: #0E1726;
+  --ink-dim: #64748B;
+  --ink-faint: rgba(14, 23, 38, 0.08);
+  --accent: #00A887;
+  --accent-deep: #064E3B;
+  --teal-card: #0A3641;
+  --border-subtle: #E2E8F0;
+}
+
+@layer base {
+  body {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: #ffffff;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.bento-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+}
+
+.pillar-dark {
+  background: linear-gradient(135deg, #0A2E36 0%, #0F3F4A 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.pillar-teal {
+  background: linear-gradient(135deg, #02808F 0%, #009988 100%);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+  .print-break-avoid {
+    break-inside: avoid;
+  }
+}

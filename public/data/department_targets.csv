@@ -1,0 +1,11 @@
+Department,TotalBeds,DoctorsPerShift_Target,NursesPerShift_Target,SupportStaffPerShift_Target,TotalRosteredStaff
+Emergency,30,5,10,5,64
+Cardiology,24,4,8,4,48
+Orthopedics,22,3,7,4,42
+Pediatrics,26,4,9,4,52
+Oncology,18,3,6,3,36
+General Surgery,24,4,8,4,47
+Internal Medicine,28,4,8,4,50
+Maternity,25,3,9,4,48
+Neurology,16,3,6,3,34
+Nephrology,16,3,6,3,34
